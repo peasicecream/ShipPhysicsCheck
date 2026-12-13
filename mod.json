@@ -1,0 +1,17 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "peasicecream.shipphysicsstuff",
+	"name": "ShipPhysicsStuff",
+	"version": "v1.0.0",
+	"developer": "peasicecream",
+	"description": "Shows the ship physics of the level",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
